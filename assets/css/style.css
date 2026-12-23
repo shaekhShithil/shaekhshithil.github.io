@@ -1,0 +1,553 @@
+/* Colors: change these to restyle the whole site. */
+:root {
+    color-scheme: light;
+    --page: #fdfcf9;
+    --text: #1a1a1a;
+    --text-soft: #4f4f4f;
+    --text-faint: #6f6f6f;
+    --rule: #dcd8cf;
+    --accent: #7a2018;
+    --placeholder: #ecebe5;
+}
+
+[data-theme="dark"] {
+    color-scheme: dark;
+    --page: #14151a;
+    --text: #e8e6e1;
+    --text-soft: #b0aca4;
+    --text-faint: #8d8a83;
+    --rule: #34363c;
+    --accent: #d99a8e;
+    --placeholder: #1e2026;
+}
+
+/* Base */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-padding-top: 60px;
+    -webkit-text-size-adjust: 100%;
+}
+
+body {
+    margin: 0;
+    background: var(--page);
+    color: var(--text);
+    font: 400 16px/1.55 "Apple SD Gothic Neo", "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+h1, h2, h3, h4, p, ul, ol {
+    margin: 0;
+    padding: 0;
+}
+
+ul, ol {
+    list-style: none;
+}
+
+h1, h2, h3, h4, strong {
+    font-weight: 600;
+}
+
+h1, h4 {
+    line-height: 1.25;
+}
+
+sub {
+    font-size: 0.7em;
+    line-height: 0;
+}
+
+a {
+    color: var(--accent);
+    text-decoration: none;
+}
+
+a:hover {
+    color: var(--text);
+    text-decoration: underline;
+    text-underline-offset: 0.16em;
+}
+
+:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+}
+
+.container {
+    width: min(720px, 100% - 36px);
+    margin-inline: auto;
+}
+
+/* Header */
+
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    background: var(--page);
+    border-bottom: 1px solid var(--rule);
+}
+
+.nav,
+.nav-items {
+    display: flex;
+    align-items: center;
+    gap: 4px 18px;
+}
+
+.nav {
+    flex-wrap: wrap;
+    justify-content: space-between;
+    min-height: 46px;
+    padding: 6px 0;
+}
+
+.nav-items a {
+    color: var(--text-soft);
+    font-size: 15px;
+}
+
+.nav-items a[aria-current="page"] {
+    color: var(--text);
+    font-weight: 600;
+}
+
+.site-name,
+.site-name:hover {
+    color: var(--text);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.theme-button {
+    display: grid;
+    place-items: center;
+    width: 26px;
+    height: 26px;
+    padding: 0;
+    background: none;
+    border: 1px solid var(--rule);
+    color: var(--text-faint);
+    cursor: pointer;
+}
+
+.theme-button:hover {
+    border-color: var(--text);
+    color: var(--text);
+}
+
+.theme-button svg {
+    width: 14px;
+    height: 14px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+[data-theme="light"] .icon-sun,
+[data-theme="dark"] .icon-moon {
+    display: none;
+}
+
+/* Intro */
+
+.intro {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 150px;
+    align-items: start;
+    gap: 26px;
+    padding: 30px 0 22px;
+}
+
+.intro h1 {
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.intro p + p {
+    margin-top: 8px;
+}
+
+.intro p:not(.email) {
+    text-align: justify;
+    hyphens: auto;
+    -webkit-hyphens: auto;
+    hyphenate-limit-chars: 10 4 4; /* only split long words */
+}
+
+.email {
+    color: var(--text-soft);
+}
+
+.intro .dot-list {
+    margin-top: 6px;
+}
+
+.portrait {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--rule);
+}
+
+/* Links separated by dots */
+
+.dot-list {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.dot-list li + li::before {
+    content: "·";
+    margin: 0 5px;
+    color: var(--text-faint);
+}
+
+/* Sections */
+
+.section {
+    padding: 22px 0;
+    border-top: 1px solid var(--rule);
+}
+
+.section h2 {
+    margin-bottom: 14px;
+    font-size: 13px;
+    letter-spacing: 0.12em;
+    line-height: 1.2;
+    text-transform: uppercase;
+}
+
+/* Updates */
+
+.updates li {
+    display: grid;
+    grid-template-columns: 84px minmax(0, 1fr);
+    gap: 12px;
+}
+
+.updates li + li {
+    margin-top: 5px;
+}
+
+.updates time {
+    padding-top: 2px;
+    color: var(--text-faint);
+    font-size: 14px;
+}
+
+.updates p {
+    color: var(--text-soft);
+}
+
+/* Research */
+
+.area {
+    color: var(--text-soft);
+    font-size: 15px;
+    line-height: 1.3;
+}
+
+.paper + .area {
+    margin-top: 14px;
+    padding-top: 20px;
+    border-top: 1px solid var(--rule);
+}
+
+.paper {
+    display: grid;
+    grid-template-columns: 168px minmax(0, 1fr);
+    align-items: start;
+    gap: 18px;
+    padding: 16px 0;
+}
+
+.area + .paper {
+    padding-top: 12px;
+}
+
+.paper + .paper {
+    border-top: 1px solid var(--rule);
+}
+
+.thumb {
+    position: relative;
+    display: block;
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+    background: var(--placeholder);
+    border: 1px solid var(--rule);
+}
+
+.thumb img,
+.thumb video {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* The SEVI clip has a title and side panels; zoom in on its main camera view. */
+.thumb-sevi video {
+    position: absolute;
+    top: -28.5%;
+    left: -8.7%;
+    width: auto;
+    max-width: none;
+    height: 147%;
+    aspect-ratio: 16 / 9;
+}
+
+.paper h4 {
+    margin-bottom: 2px;
+    font-size: 16px;
+}
+
+.paper h4 a {
+    color: var(--text);
+}
+
+.paper h4 a:hover {
+    color: var(--accent);
+}
+
+.venue {
+    color: var(--text-faint);
+    font-size: 14px;
+    letter-spacing: 0.02em;
+}
+
+.authors {
+    color: var(--text-soft);
+    font-size: 15px;
+    line-height: 1.45;
+}
+
+.authors a {
+    color: inherit;
+}
+
+.authors a:hover {
+    color: var(--text);
+}
+
+.paper .dot-list {
+    margin-top: 3px;
+    font-size: 15px;
+}
+
+/* Academic lineage page */
+
+.lineage {
+    padding: 30px 0 26px;
+}
+
+.lineage-intro {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 150px;
+    align-items: start;
+    gap: 26px;
+}
+
+.lineage h1 {
+    margin-bottom: 4px;
+    font-size: 26px;
+}
+
+.subtitle {
+    margin-bottom: 12px;
+    color: var(--text-soft);
+    font-style: italic;
+}
+
+.lineage figure {
+    margin: 0;
+}
+
+.lineage figure img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--rule);
+}
+
+.lineage figcaption {
+    margin-top: 6px;
+    color: var(--text-soft);
+    font-size: 13px;
+    line-height: 1.35;
+}
+
+.lineage .years {
+    white-space: nowrap;
+}
+
+.lineage figcaption a {
+    display: block;
+    margin-top: 2px;
+    color: var(--text-faint);
+    font-size: 12px;
+}
+
+.lineage figcaption a:hover {
+    color: var(--text);
+}
+
+.lineage-stats {
+    margin-top: 20px;
+    padding-top: 16px;
+    border-top: 1px solid var(--rule);
+    color: var(--text-faint);
+    font-size: 15px;
+}
+
+.lineage-stats strong {
+    color: var(--text);
+}
+
+.lineage-timeline {
+    margin: 12px 0 18px;
+}
+
+.lineage-timeline li {
+    position: relative;
+    display: grid;
+    grid-template-columns: 150px minmax(0, 1fr);
+    gap: 18px;
+    padding: 4px 0 4px 26px;
+    color: var(--text-soft);
+}
+
+.lineage-timeline .name {
+    color: var(--text);
+    font-weight: 600;
+}
+
+/* Connecting line, trimmed to start and end at the first and last nodes */
+.lineage-timeline li::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 5px;
+    width: 1px;
+    background: var(--rule);
+}
+
+.lineage-timeline li:first-child::before {
+    top: 16px;
+}
+
+.lineage-timeline li:last-child::before {
+    bottom: auto;
+    height: 16px;
+}
+
+/* Nodes */
+.lineage-timeline li::after {
+    content: "";
+    position: absolute;
+    top: 10px;
+    left: 1px;
+    width: 9px;
+    height: 9px;
+    background: var(--page);
+    border: 1.5px solid var(--text-faint);
+    border-radius: 50%;
+}
+
+/* Galileo */
+.lineage-timeline li:last-child::after {
+    top: 10px;
+    left: 0;
+    width: 11px;
+    height: 11px;
+    background: var(--accent);
+    border-color: var(--accent);
+}
+
+.lineage-timeline li:last-child .name {
+    font-size: 17px;
+}
+
+.lineage-note {
+    color: var(--text-faint);
+    font-size: 14px;
+    font-style: italic;
+}
+
+/* Footer */
+
+.site-footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 4px 18px;
+    padding: 16px 0 28px;
+    border-top: 1px solid var(--rule);
+    color: var(--text-faint);
+    font-size: 14px;
+}
+
+/* Phones */
+
+@media (max-width: 700px) {
+    body {
+        font-size: 15px;
+    }
+
+    .intro,
+    .paper {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .intro {
+        gap: 18px;
+        padding-top: 24px;
+    }
+
+    .portrait {
+        max-width: 170px;
+    }
+
+    .thumb {
+        width: 100%;
+        max-width: 280px;
+    }
+}
+
+@media (max-width: 520px) {
+    .container {
+        width: calc(100% - 26px);
+    }
+
+    .updates li {
+        display: block;
+    }
+
+    .lineage-intro {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 16px;
+    }
+
+    .lineage figure {
+        display: grid;
+        grid-template-columns: 130px minmax(0, 1fr);
+        align-items: end;
+        gap: 12px;
+    }
+
+    .lineage-timeline li {
+        grid-template-columns: 128px minmax(0, 1fr);
+        gap: 10px;
+        padding-left: 22px;
+    }
+}

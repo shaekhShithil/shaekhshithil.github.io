@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Shaekh Shithil</title>
+    <meta name="description" content="Shaekh Shithil. Robotics PhD student at Indiana University Bloomington working on robot learning: safe and efficient real-world reinforcement learning, policy post-training and test-time adaptation, and field robotics.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Shaekh Shithil">
+    <meta property="og:description" content="Robotics PhD student at Indiana University Bloomington working on robot learning: safe and efficient real-world reinforcement learning, policy post-training and test-time adaptation, and field robotics.">
+
+    <!-- Apply the saved theme before the page paints, so dark mode does not flash. -->
+    <script>
+        try {
+            document.documentElement.dataset.theme = localStorage.getItem("theme") === "dark" ? "dark" : "light";
+        } catch (e) {
+            document.documentElement.dataset.theme = "light";
+        }
+    </script>
+
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <nav class="nav container" aria-label="Main">
+            <a class="site-name" href="#home">Shaekh Shithil</a>
+            <div class="nav-items">
+                <a href="#updates">Updates</a>
+                <a href="#research">Research</a>
+                <a href="lineage.html">Academic Lineage</a>
+                <button class="theme-button" type="button" aria-label="Dark mode" aria-pressed="false" title="Toggle dark mode">
+                    <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" />
+                    </svg>
+                    <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+                        <circle cx="12" cy="12" r="4.5" />
+                        <path d="M12 1.5v2.5M12 20v2.5M1.5 12H4M20 12h2.5M4.6 4.6l1.7 1.7M17.7 17.7l1.7 1.7M4.6 19.4l1.7-1.7M17.7 6.3l1.7-1.7" />
+                    </svg>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container" id="home">
+
+        <!-- Intro -->
+        <section class="intro">
+            <div class="intro-text">
+                <h1>Shaekh Shithil</h1>
+                <p>
+                    I am interested in enabling robots to continually learn, adapt, and improve through
+                    experience. My research focuses on understanding the limitations of robot policies and
+                    overcoming them through safe and efficient real-world reinforcement learning, with a
+                    particular interest in extending the capabilities of robot foundation models through
+                    policy post-training and test-time adaptation.
+                </p>
+                <p>
+                    I am a PhD student at <a href="https://bloomington.iu.edu/">Indiana University Bloomington</a>,
+                    advised by Prof. <a href="https://vail-robotics.net/pages/lantaoliu">Lantao Liu</a> at the
+                    <a href="https://vail-robotics.net/pages/research">Vehicle Autonomy and Intelligence Lab (VAIL)</a>.
+                    I also enjoy building full-stack robotic systems and actively work on field robotics.
+                </p>
+                <p>
+                    Previously, I received my Bachelor's degree in Mechanical Engineering from
+                    <a href="https://www.utm.my/">University of Technology Malaysia (UTM)</a>, advised by
+                    <a href="https://scholar.google.com/citations?user=1uq08KwAAAAJ&amp;hl=en">Prof. Ahmad Athif</a>.
+                </p>
+                <p class="email"><a href="mailto:sshithil@iu.edu">sshithil@iu.edu</a></p>
+                <!-- To add a profile link, copy the <li> line below and change the address and name. -->
+                <ul class="dot-list">
+                    <li><a href="https://scholar.google.com/citations?user=x8MM8c4AAAAJ&amp;hl=en">Google Scholar</a></li>
+                    <li><a href="https://www.linkedin.com/in/shaekh-shithil-2ba4ba1a4/">LinkedIn</a></li>
+                    <li><a href="https://github.com/shaekhShithil">GitHub</a></li>
+                </ul>
+            </div>
+            <img class="portrait" src="assets/images/profile.jpg" width="450" height="450" alt="Portrait of Shaekh Shithil">
+        </section>
+
+        <!-- Updates: newest first -->
+        <section class="section" id="updates">
+            <h2>Updates</h2>
+            <ul class="updates">
+                <li>
+                    <time datetime="2026-10">Oct 2026</time>
+                    <p>Invited to serve as a reviewer for ICRA.</p>
+                </li>
+                <li>
+                    <time datetime="2026-09">Sep 2026</time>
+                    <p><a href="https://sevi-safe.github.io/">SEVI</a>, our work on safe real-world reinforcement learning, was accepted to IEEE Robotics and Automation Letters (RA-L).</p>
+                </li>
+                <li>
+                    <time datetime="2026-06">Jun 2026</time>
+                    <p><a href="https://seoyoung1215.github.io/seeing-where-to-deploy/">Seeing Where to Deploy</a> was accepted to IROS 2026.</p>
+                </li>
+                <li>
+                    <time datetime="2025-07">Jul 2025</time>
+                    <p><a href="https://arxiv.org/abs/2603.00972">miniUGV<sub>2</sub></a> was presented at <a href="https://iser2025.org/">ISER 2025</a> in Santa Fe, New Mexico.</p>
+                </li>
+                <li>
+                    <time datetime="2025-01">Jan 2025</time>
+                    <p>I started my PhD at Indiana University, advised by Prof. <a href="https://vail-robotics.net/pages/lantaoliu">Lantao Liu</a>.</p>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Research: each paper is one <article class="paper"> block -->
+        <section class="section" id="research">
+            <h2>Research</h2>
+
+            <h3 class="area">Robot Learning</h3>
+
+            <article class="paper">
+                <a class="thumb thumb-sevi" href="https://sevi-safe.github.io/" aria-label="SEVI project website">
+                    <video muted loop playsinline preload="metadata" poster="assets/images/sevi-poster.jpg" data-autoplay>
+                        <source src="assets/videos/sevi.mp4" type="video/mp4">
+                    </video>
+                </a>
+                <div>
+                    <p class="venue">IEEE RA-L 2026</p>
+                    <h4><a href="https://sevi-safe.github.io/">SEVI: Safe Evidential Real-World Reinforcement Learning</a></h4>
+                    <p class="authors">
+                        <strong>Shaekh Shithil</strong>,
+                        <a href="https://vail-robotics.net/pages/lantaoliu">Lantao Liu</a>
+                    </p>
+                    <ul class="dot-list">
+                        <li><a href="https://sevi-safe.github.io/">Website</a></li>
+                        <li><a href="https://doi.org/10.1109/LRA.2026.3746125">IEEE</a></li>
+                    </ul>
+                </div>
+            </article>
+
+            <h3 class="area">Field Robotics</h3>
+
+            <article class="paper">
+                <a class="thumb" href="https://seoyoung1215.github.io/seeing-where-to-deploy/" aria-label="Seeing Where to Deploy project website">
+                    <img src="assets/images/iros2026.jpg" alt="A drone standing over a small tracked ground robot">
+                </a>
+                <div>
+                    <p class="venue">IROS 2026</p>
+                    <h4><a href="https://seoyoung1215.github.io/seeing-where-to-deploy/">Seeing Where to Deploy: Metric RGB-Based Traversability Analysis for Aerial-to-Ground Hidden Space Inspection</a></h4>
+                    <p class="authors">
+                        <a href="https://seoyoung1215.github.io/">Seoyoung Lee</a>,
+                        <strong>Shaekh Shithil</strong>,
+                        Durgakant Pushp,
+                        <a href="https://vail-robotics.net/pages/lantaoliu">Lantao Liu</a>,
+                        <a href="https://www.vita-group.space/pi">Zhangyang Wang</a>
+                    </p>
+                    <ul class="dot-list">
+                        <li><a href="https://seoyoung1215.github.io/seeing-where-to-deploy/">Website</a></li>
+                        <li><a href="https://arxiv.org/abs/2603.14639">arXiv</a></li>
+                    </ul>
+                </div>
+            </article>
+
+            <article class="paper">
+                <a class="thumb" href="https://arxiv.org/abs/2603.00972" aria-label="miniUGV2 paper on arXiv">
+                    <img src="assets/images/miniugv2.jpg" alt="The miniUGV2 tracked robot raised on its arms">
+                </a>
+                <div>
+                    <p class="venue">ISER 2025</p>
+                    <h4><a href="https://arxiv.org/abs/2603.00972">miniUGV<sub>2</sub>: A Compact UAV-Deployable Tracked Ground Vehicle with Manipulation Capabilities</a></h4>
+                    <p class="authors">
+                        Durgakant Pushp,
+                        Swapnil Kalhapure,
+                        <strong>Shaekh Shithil</strong>,
+                        <a href="https://vail-robotics.net/pages/lantaoliu">Lantao Liu</a>
+                    </p>
+                    <ul class="dot-list">
+                        <li><a href="https://arxiv.org/abs/2603.00972">arXiv</a></li>
+                    </ul>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <footer class="site-footer container">
+        <p>&copy; Shaekh Shithil</p>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Academic Lineage | Shaekh Shithil</title>
+    <meta name="description" content="My academic lineage across four centuries, from robotics to Galileo.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Academic Lineage | Shaekh Shithil">
+    <meta property="og:description" content="My academic lineage across four centuries, from robotics to Galileo.">
+
+    <!-- Apply the saved theme before the page paints, so dark mode does not flash. -->
+    <script>
+        try {
+            document.documentElement.dataset.theme = localStorage.getItem("theme") === "dark" ? "dark" : "light";
+        } catch (e) {
+            document.documentElement.dataset.theme = "light";
+        }
+    </script>
+
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <nav class="nav container" aria-label="Main">
+            <a class="site-name" href="index.html#home">Shaekh Shithil</a>
+            <div class="nav-items">
+                <a href="index.html#updates">Updates</a>
+                <a href="index.html#research">Research</a>
+                <a href="lineage.html" aria-current="page">Academic Lineage</a>
+                <button class="theme-button" type="button" aria-label="Dark mode" aria-pressed="false" title="Toggle dark mode">
+                    <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" />
+                    </svg>
+                    <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+                        <circle cx="12" cy="12" r="4.5" />
+                        <path d="M12 1.5v2.5M12 20v2.5M1.5 12H4M20 12h2.5M4.6 4.6l1.7 1.7M17.7 17.7l1.7 1.7M4.6 19.4l1.7-1.7M17.7 6.3l1.7-1.7" />
+                    </svg>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="lineage">
+            <div class="lineage-intro">
+                <div>
+                    <h1>From Robotics to Galileo</h1>
+                    <p class="subtitle">My academic lineage across four centuries.</p>
+                    <p>
+                        Ever wondered how far back your academic roots go? I traced mine and, much to my
+                        surprise, ended up at Galileo. Along the way, I discovered an unexpected connection
+                        between robotics, physics, chemistry, medicine, and anatomy.
+                    </p>
+                </div>
+                <figure>
+                    <img src="assets/images/galileo.webp" width="420" height="560" alt="Oil portrait of an elderly Galileo Galilei with a long gray beard, in dark clothing">
+                    <figcaption>
+                        Galileo Galilei <span class="years">(1564–1642).</span>
+                        <a href="https://commons.wikimedia.org/wiki/File:Justus_Sustermans_-_Portrait_of_Galileo_Galilei,_1636_(cropped).jpg">Justus Sustermans, via Wikimedia Commons</a>
+                    </figcaption>
+                </figure>
+            </div>
+
+            <p class="lineage-stats"><strong>22</strong> generations · <strong>400+</strong> years of science</p>
+
+            <!-- Newest to oldest. Each person is one <li>. -->
+            <ol class="lineage-timeline">
+                <li><span class="name"><a href="https://vail-robotics.net/pages/lantaoliu">Lantao Liu</a></span> <span>My advisor, robotics</span></li>
+                <li><span class="name">Dylan Shell</span> <span>Multi-robot systems</span></li>
+                <li><span class="name">Maja Matarić</span> <span>Socially assistive robots</span></li>
+                <li><span class="name">Rodney Brooks</span> <span>Behavior-based robots, co-founded iRobot</span></li>
+                <li><span class="name">Thomas Binford</span> <span>Computer vision</span></li>
+                <li><span class="name">Myron Good</span> <span>Particle physics</span></li>
+                <li><span class="name">Henry Newson</span> <span>Nuclear physics</span></li>
+                <li><span class="name">William Harkins</span> <span>Chemist, predicted the neutron</span></li>
+                <li><span class="name">Robert Swain</span> <span>Chemist, once acting president of Stanford</span></li>
+                <li><span class="name">Lafayette Mendel</span> <span>Helped discover vitamin A</span></li>
+                <li><span class="name">Russell Chittenden</span> <span>“Father of American biochemistry”</span></li>
+                <li><span class="name">Wilhelm Kühne</span> <span>Coined the word “enzyme”</span></li>
+                <li><span class="name">Rudolph Wagner</span> <span>Physiologist</span></li>
+                <li><span class="name">Johann Schönlein</span> <span>Physician</span></li>
+                <li><span class="name">Ignaz Döllinger</span> <span>Anatomist and physiologist</span></li>
+                <li><span class="name">Antonio Scarpa</span> <span>Anatomist (his head is still on display in Pavia)</span></li>
+                <li><span class="name">Giovanni Morgagni</span> <span>Father of pathology</span></li>
+                <li><span class="name">Antonio Valsalva</span> <span>Yes, the Valsalva maneuver guy</span></li>
+                <li><span class="name">Marcello Malpighi</span> <span>Discovered capillaries</span></li>
+                <li><span class="name">Giovanni Borelli</span> <span>Pioneer of biomechanics — robotics before robots, perhaps?</span></li>
+                <li><span class="name">Benedetto Castelli</span> <span>Galileo’s student</span></li>
+                <li><span class="name">Galileo Galilei</span> <span>🔭</span></li>
+            </ol>
+
+            <p class="lineage-note">Earlier connections in this lineage include academic mentorship rather than formal doctoral supervision.</p>
+        </section>
+    </main>
+
+    <footer class="site-footer container">
+        <p>&copy; Shaekh Shithil</p>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
