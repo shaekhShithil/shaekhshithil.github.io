@@ -264,9 +264,9 @@ a:hover {
 
 .paper {
     display: grid;
-    grid-template-columns: 168px minmax(0, 1fr);
+    grid-template-columns: 264px minmax(0, 1fr);
     align-items: start;
-    gap: 18px;
+    gap: 22px;
     padding: 16px 0;
 }
 
@@ -293,17 +293,6 @@ a:hover {
     width: 100%;
     height: 100%;
     object-fit: cover;
-}
-
-/* The SEVI clip has a title and side panels; zoom in on its main camera view. */
-.thumb-sevi video {
-    position: absolute;
-    top: -28.5%;
-    left: -8.7%;
-    width: auto;
-    max-width: none;
-    height: 147%;
-    aspect-ratio: 16 / 9;
 }
 
 .paper h4 {
@@ -520,7 +509,7 @@ a:hover {
 
     .thumb {
         width: 100%;
-        max-width: 280px;
+        max-width: 420px;
     }
 }
 
